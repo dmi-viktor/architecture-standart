@@ -19,7 +19,7 @@
         <mxCell id="vx9AV_oZ1IN24nhcM98z-6" parent="vx9AV_oZ1IN24nhcM98z-5" style="shape=actor;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;strokeWidth=1;fontSize=13;fillColor=#dae8fc;spacingTop=13;" value="" vertex="1">
           <mxGeometry height="100" width="85.71" x="10.25" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="vx9AV_oZ1IN24nhcM98z-7" parent="vx9AV_oZ1IN24nhcM98z-5" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Кол-центр банка&lt;/b&gt;&lt;/span&gt;" vertex="1">
+        <mxCell id="vx9AV_oZ1IN24nhcM98z-7" parent="vx9AV_oZ1IN24nhcM98z-5" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Кол-центр партнерский&lt;/b&gt;" vertex="1">
           <mxGeometry height="49.56521739130435" width="99.1304347826087" x="3.535652173913021" y="130.00478260869565" as="geometry" />
         </mxCell>
         <mxCell id="vx9AV_oZ1IN24nhcM98z-8" connectable="0" parent="1" style="group" value="" vertex="1">
@@ -28,7 +28,7 @@
         <mxCell id="vx9AV_oZ1IN24nhcM98z-9" parent="vx9AV_oZ1IN24nhcM98z-8" style="shape=actor;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;strokeWidth=1;fontSize=13;fillColor=#dae8fc;spacingTop=13;" value="" vertex="1">
           <mxGeometry height="100" width="85.71" x="10.25" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="vx9AV_oZ1IN24nhcM98z-10" parent="vx9AV_oZ1IN24nhcM98z-8" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Кол-центр партнерский&lt;/b&gt;&lt;/span&gt;" vertex="1">
+        <mxCell id="vx9AV_oZ1IN24nhcM98z-10" parent="vx9AV_oZ1IN24nhcM98z-8" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Кол-центр банка&lt;/b&gt;" vertex="1">
           <mxGeometry height="49.56521739130435" width="99.1304347826087" x="3.535652173913021" y="130.00478260869565" as="geometry" />
         </mxCell>
         <mxCell id="vx9AV_oZ1IN24nhcM98z-11" connectable="0" parent="1" style="group" value="" vertex="1">
